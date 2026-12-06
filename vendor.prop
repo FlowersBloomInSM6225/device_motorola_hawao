@@ -15,3 +15,6 @@ ro.surface_flinger.set_touch_timer_ms=0
 
 # Radio
 ro.vendor.radio.imei.sv=14
+
+# SoC
+ro.halcyon.soc.marketname=Qualcomm Snapdragon 680
